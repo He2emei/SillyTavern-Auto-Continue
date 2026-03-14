@@ -1,0 +1,63 @@
+<div class="auto-continue-settings">
+    <div class="inline-drawer">
+        <div class="inline-drawer-toggle inline-drawer-header">
+            <b>Auto Continue</b>
+            <div class="inline-drawer-icon fa-solid fa-circle-chevron-down down"></div>
+        </div>
+        <div class="inline-drawer-content">
+            <div class="auto-continue-field">
+                <label for="auto_continue_message">
+                    <span>发送消息</span>
+                </label>
+                <textarea id="auto_continue_message"
+                          class="text_pole textarea_compact"
+                          rows="2"
+                          placeholder="例如：继续"></textarea>
+            </div>
+
+            <div class="auto-continue-row">
+                <div class="auto-continue-field">
+                    <label for="auto_continue_count">
+                        <span>发送次数</span>
+                    </label>
+                    <input id="auto_continue_count"
+                           type="number"
+                           class="text_pole"
+                           min="1"
+                           max="999"
+                           value="5" />
+                </div>
+                <div class="auto-continue-field">
+                    <label for="auto_continue_delay">
+                        <span>间隔 (ms)</span>
+                    </label>
+                    <input id="auto_continue_delay"
+                           type="number"
+                           class="text_pole"
+                           min="0"
+                           max="60000"
+                           step="100"
+                           value="1500" />
+                </div>
+            </div>
+
+            <div class="auto-continue-progress-wrap">
+                <div class="auto-continue-bar-bg">
+                    <div id="auto_continue_bar" class="auto-continue-bar-fill"></div>
+                </div>
+                <span id="auto_continue_progress" class="auto-continue-progress-text"></span>
+            </div>
+
+            <div class="auto-continue-actions">
+                <button id="auto_continue_start" class="menu_button menu_button_icon">
+                    <i class="fa-solid fa-play"></i>
+                    <span>开始</span>
+                </button>
+                <button id="auto_continue_stop" class="menu_button menu_button_icon" disabled>
+                    <i class="fa-solid fa-stop"></i>
+                    <span>停止</span>
+                </button>
+            </div>
+        </div>
+    </div>
+</div>

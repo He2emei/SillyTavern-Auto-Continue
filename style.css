@@ -1,0 +1,75 @@
+/* Auto Continue — Extension Styles */
+
+.auto-continue-settings .inline-drawer-content {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    padding: 8px 0;
+}
+
+.auto-continue-field {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.auto-continue-field label {
+    font-size: 0.85em;
+    opacity: 0.8;
+}
+
+.auto-continue-row {
+    display: flex;
+    gap: 10px;
+}
+
+.auto-continue-row .auto-continue-field {
+    flex: 1;
+}
+
+/* Progress bar */
+.auto-continue-progress-wrap {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 24px;
+}
+
+.auto-continue-bar-bg {
+    flex: 1;
+    height: 6px;
+    border-radius: 3px;
+    background: var(--SmartThemeBlurTintColor, rgba(255,255,255,0.1));
+    overflow: hidden;
+}
+
+.auto-continue-bar-fill {
+    height: 100%;
+    width: 0%;
+    border-radius: 3px;
+    background: var(--SmartThemeQuoteColor, #5c90f0);
+    transition: width 0.3s ease;
+}
+
+.auto-continue-progress-text {
+    font-size: 0.8em;
+    min-width: 50px;
+    text-align: right;
+    opacity: 0.7;
+}
+
+.auto-continue-progress-text.active {
+    opacity: 1;
+    font-weight: bold;
+}
+
+/* Action buttons */
+.auto-continue-actions {
+    display: flex;
+    gap: 6px;
+}
+
+.auto-continue-actions .menu_button {
+    flex: 1;
+    justify-content: center;
+}
